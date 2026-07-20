@@ -1,0 +1,6 @@
+{
+  "name": "Sweetsons Library 1.2b",
+  "description": "An elegant book and magazine reader powered by Google Drive, supporting offline reading, progress synchronization across devices, and secure streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
